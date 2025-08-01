@@ -1,0 +1,138 @@
+/* Reset default browser styles and use border-box model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body styles - font, background, text color */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9edee;
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Header styling with dark background color */
+.my-header {
+  background-color: #222f3f;
+}
+
+/* Amazon logo sizing and positioning */
+.logo {
+  padding: 1rem 1rem 0 3rem;
+  width: 12rem;
+}
+
+/* Navigation bar with darker blue background */
+.navbar {
+  background: #364759;
+  padding: 0 2rem;
+}
+
+
+
+/* Navigation items displayed horizontally using inline-block */
+.navbar-items {
+  display: inline-block;
+  padding: 0.5rem 0.5rem;
+  list-style: none;
+}
+
+/* Navigation links styling - white text without underline */
+.navbar-link {
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Main content container with horizontal padding */
+.container {
+  padding: 0 3rem;
+}
+
+/* Orange promotional banner with white text */
+.promo {
+  background-color: #f56600;
+  padding: 0.5rem 0;
+  color: #fff;
+}
+
+/* Light yellow text for emphasis in promo section */
+.promo-span {
+  color: #fff6e1;
+}
+
+/* Hero banner with background image and white text */
+.banner {
+  width: 100%;
+  color: #fff;
+  background-image: url("../images/bg-image.png");
+  background-size: contain;
+}
+
+/* Large title text in the banner section */
+.banner-title {
+  font-size: 2.5rem;
+  margin-bottom: 1.3rem;
+}
+
+/* Subtitle text in the banner section */
+.banner-paragraph {
+  font-size: 1.5rem;
+}
+
+/* White background container for product cards */
+.section-cards {
+  padding: 1.5rem 1.8rem;
+  background-color: #fff;
+}
+
+/* Text section above product cards */
+.cards-text {
+  display: block;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+/* Individual product card styling - displayed inline with specific width */
+.card {
+  display: inline-block;
+  width: 23%;
+  margin: 0 1rem;
+}
+
+/* Remove left margin from first card to align with section title */
+.card:first-child {
+    margin-left: 0; 
+  }
+
+/* Product images with shadow, fixed height, and rounded corners */
+.card-image {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    min-height: 30rem; 
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+/* Back to top navigation bar with dark blue background */
+.back-to-top {
+  color: #fff;
+  background-color: #364759;
+}
+
+/* White text for back to top link */
+.back-to-top-link {
+  color: #fff;
+}
+
+/* Footer with dark background matching header */
+footer {
+  background-color: #222f3f;
+}
+
+/* Footer logo sizing */
+.footer-logo {
+  width: 13rem;
+}

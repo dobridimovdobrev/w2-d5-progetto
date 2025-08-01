@@ -1,0 +1,68 @@
+/* Centers text horizontally within an element */
+.text-center{
+    text-align: center;
+}
+
+/* Makes text bold for emphasis */
+.text-bold{
+    font-weight: bold;
+}
+
+/* Styling for secondary headings - semi-bold and larger font */
+.secondary-title{
+    font-size: 1.6rem;
+    font-weight:600;
+    display: inline-block;
+}
+
+/* Styling for secondary links - semi-bold and teal color */
+.secondary-link{
+    font-weight:600;
+    color:#23707F;
+    text-decoration: none;
+}
+
+/* Adds horizontal padding of 1rem (left and right) */
+.px-1{
+    padding: 0 1rem;
+}
+
+/* Adds vertical padding of 1rem (top and bottom) */
+.py-1{
+    padding: 1rem 0;
+}
+
+/* Adds larger vertical padding of 3rem (top and bottom) */
+.py-3{
+    padding: 3rem 0;
+}
+
+/* Adds extra large vertical padding of 5rem (top and bottom) */
+.py-5{
+    padding: 5rem 0;
+}
+
+/* Adds vertical margin of 3rem (top and bottom) */
+.my-3{
+    margin: 3rem 0;
+}
+
+/* Adds small bottom margin of 1rem */
+.mb-1{
+    margin-bottom: 1rem;
+}
+
+/* Adds medium bottom margin of 2rem */
+.mb-2{
+    margin-bottom: 2rem;
+}
+
+/* Adds large bottom margin of 3rem */
+.mb-3{
+    margin-bottom: 3rem;
+}
+
+/* Adds extra large bottom margin of 5rem */
+.mb-5{
+    margin-bottom: 5rem;
+}
